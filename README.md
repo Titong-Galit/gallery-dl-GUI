@@ -520,3 +520,18 @@ or your real config/output folders.
 * Leave *Filename format* empty to keep each site's own default naming.
 * Lost a login? Cookies expire. Grab fresh ones and test again.
 
+<img width="1218" height="832" alt="window_20261222_201047" src="https://github.com/user-attachments/assets/abe2a163-e5dc-440c-a87c-81cf71ad3d32" />
+<img width="1218" height="832" alt="window_20261222_201042" src="https://github.com/user-attachments/assets/28bc643e-238a-4e64-9651-41bba3548f8c" />
+<img width="1218" height="832" alt="window_20261222_201037" src="https://github.com/user-attachments/assets/929e90bb-9f65-4c23-b573-1e98e3f3fb13" />
+<img width="1122" height="832" alt="window_20261222_201033" src="https://github.com/user-attachments/assets/e000763b-c7cd-4a1e-b2ac-4706d3ba8f5d" />
+<img width="1122" height="832" alt="window_20261222_200509" src="https://github.com/user-attachments/assets/8f04417c-5f67-4566-b0ad-83865ec6b3b9" />
+<img width="1122" height="832" alt="window_20261222_200329" src="https://github.com/user-attachments/assets/1d4bf958-7467-41e8-91fc-595d6701062a" />
+<img width="722" height="532" alt="window_20261222_200247" src="https://github.com/user-attachments/assets/f2cfcc84-36df-422b-9244-1bbea78f8417" />
+<img width="1122" height="832" alt="window_20261222_200228" src="https://github.com/user-attachments/assets/373e9664-7d5a-4925-8051-bb5bbbd43c8e" />
+<img width="1122" height="832" alt="window_20261222_200224" src="https://github.com/user-attachments/assets/a37eeea4-7a37-4960-bbca-e6ec013a8c9c" />
+<img width="1122" height="832" alt="window_20261222_200219" src="https://github.com/user-attachments/assets/764867ad-7810-4a50-8015-5c5925942af7" />
+<img width="1122" height="832" alt="window_20261222_200154" src="https://github.com/user-attachments/assets/a0fce9de-3da1-4bb2-9c3b-2d9af41507f6" />
+<img width="1122" height="832" alt="window_20261222_200035" src="https://github.com/user-attachments/assets/09402269-4c84-4562-a9e5-b3a9e8d983dc" />
+<img width="1122" height="832" alt="window_20261222_200032" src="https://github.com/user-attachments/assets/b691f2c2-0a2d-467b-83e2-2a70f8c0d0de" />
+<img width="1122" height="832" alt="window_20261222_200026" src="https://github.com/user-attachments/assets/5df3b725-92f7-4489-8bce-34c417fba01e" />
+<img width="1122" height="832" alt="window_20261222_200021" src="https://github.com/user-attachments/assets/3f30a075-b78d-4c85-b23b-e9764bd4e05f" />
