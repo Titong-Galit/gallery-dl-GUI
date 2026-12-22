@@ -520,6 +520,8 @@ or your real config/output folders.
 * Leave *Filename format* empty to keep each site's own default naming.
 * Lost a login? Cookies expire. Grab fresh ones and test again.
 
+
+<img width="1218" height="832" alt="window_20261222_201825" src="https://github.com/user-attachments/assets/eb0a2c85-1582-4797-9e69-9f072680ccb0" />
 <img width="1218" height="832" alt="window_20261222_201047" src="https://github.com/user-attachments/assets/abe2a163-e5dc-440c-a87c-81cf71ad3d32" />
 <img width="1218" height="832" alt="window_20261222_201042" src="https://github.com/user-attachments/assets/28bc643e-238a-4e64-9651-41bba3548f8c" />
 <img width="1218" height="832" alt="window_20261222_201037" src="https://github.com/user-attachments/assets/929e90bb-9f65-4c23-b573-1e98e3f3fb13" />
